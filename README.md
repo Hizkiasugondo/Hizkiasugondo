@@ -46,7 +46,7 @@ dan membangun project sendiri.
 ## ─── Find Me ───
 
 <a href="https://github.com/Hizkiasugondo"><img src="github.svg" alt="GitHub" /></a>
-<a href="https://instagram.com/usernamekamu"><img src="instagram.svg" alt="Instagram" /></a>
+<a href="https://instagram.com//hizz.el"><img src="instagram.svg" alt="Instagram" /></a>
 <a href="mailto:hizkiaimanuel865@gmail.com"><img src="email.svg" alt="Email" /></a>
 
 </div>
