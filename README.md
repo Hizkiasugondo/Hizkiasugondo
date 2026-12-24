@@ -22,7 +22,7 @@
 
 <div align="center">
 
-## 💻 Tech Stack
+<img src="./tech-header.svg" alt="Tech Stack" width="100%">
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
@@ -48,7 +48,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## ─── Numbers ───
+<img src="./numbers-header.svg" alt="Numbers" width="100%">
 
 <img src="profile/stats.svg" alt="Statistik GitHub" />
 
