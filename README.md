@@ -2,7 +2,9 @@
 <img src="./banner-bio-gitar-bintang.svg" alt="Hizkia Sugondo, Full Stack Developer" width="100%">
 
 
-## ─── Who Am I ───
+
+<img src="./who-header.svg" alt="Who Am I" width="100%">
+ <img src="./who-am-i-v2.png" alt="Hi, I'm Hizkia, a Full Stack Developer and Informatics student. I build web apps, from database design to the interface. Currently exploring Go and Docker. When I'm not coding, I'm usually playing guitar." width="100%">
 
 Halo, saya Hizkia. Saya lagi belajar web development<br/>
 dan membangun project sendiri.
