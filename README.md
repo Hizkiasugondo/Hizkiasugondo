@@ -1,13 +1,21 @@
 <div align="center">
+
 <img src="./banner-bio-gitar-bintang.svg" alt="Hizkia Sugondo, Full Stack Developer" width="100%">
 
-
-
 <img src="./who-header.svg" alt="Who Am I" width="100%">
- <img src="./who-am-i-v2.png" alt="Hi, I'm Hizkia, a Full Stack Developer and Informatics student. I build web apps, from database design to the interface. Currently exploring Go and Docker. When I'm not coding, I'm usually playing guitar." width="100%">
 
-Halo, saya Hizkia. Saya lagi belajar web development<br/>
-dan membangun project sendiri.
+</div>
+
+<img src="./mata.svg" alt="Mata mengintip" align="right" width="200">
+
+<p>Hi, I'm <b>Hizkia</b>, a Full Stack Developer and Informatics student.</p>
+<p>I build web apps, from database design to the interface.</p>
+<p>Currently exploring <b>Go</b> and <b>Docker</b>.</p>
+<p>When I'm not coding, I'm usually playing guitar.</p>
+
+<br clear="right">
+
+<div align="center">
 
 ## 💻 Tech Stack
 
@@ -47,4 +55,5 @@ dan membangun project sendiri.
 <a href="https://tiktok.com/@wizzzk1ng"><img src="tiktok.svg" alt="TikTok" /></a>
 
 <img src="banner.svg" alt="From Concept to Reality" width="100%" />
+
 </div>
