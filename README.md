@@ -52,6 +52,9 @@
 
 <img src="profile/stats.svg" alt="Statistik GitHub" />
 
+<img src="./commit-header.svg" alt="Commit Activity" width="100%">
+<img src="https://raw.githubusercontent.com/Hizkiasugondo/Hizkiasugondo/output/pacman-contribution-graph-dark.svg" alt="Grafik kontribusi" width="100%">
+
 <img src="findme.svg" alt="Find Me" width="100%" />
 
 <a href="https://github.com/Hizkiasugondo"><img src="github.svg" alt="GitHub" /></a>
