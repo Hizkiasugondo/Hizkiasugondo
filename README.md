@@ -1,6 +1,6 @@
 <div align="center">
+<img src="./banner-bio-gitar-bintang.svg" alt="Hizkia Sugondo, Full Stack Developer" width="100%">
 
-<img src="banner.svg" alt="From Concept to Reality" width="100%" />
 
 ## ─── Who Am I ───
 
@@ -44,4 +44,5 @@ dan membangun project sendiri.
 <a href="mailto:hizkiaimanuel865@gmail.com"><img src="email.svg" alt="Email" /></a>
 <a href="https://tiktok.com/@wizzzk1ng"><img src="tiktok.svg" alt="TikTok" /></a>
 
+<img src="banner.svg" alt="From Concept to Reality" width="100%" />
 </div>
