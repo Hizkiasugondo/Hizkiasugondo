@@ -1,3 +1,5 @@
+<div align="center">
+
 <img src="banner.svg" alt="From Concept to Reality" width="100%" />
 
 ## ─── Who Am I ───
@@ -31,17 +33,15 @@ dan membangun project sendiri.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## ─── Contributions ───
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hizkiasugondo&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=C9D1D9&area=true&hide_border=true" width="100%" />
-
 ## ─── Numbers ───
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hizkiasugondo&show_icons=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&hide_border=true" />
+<img src="profile/stats.svg" alt="Statistik GitHub" />
 
 <img src="findme.svg" alt="Find Me" width="100%" />
+
 <a href="https://github.com/Hizkiasugondo"><img src="github.svg" alt="GitHub" /></a>
-<a href="https://instagram.com//hizz.el"><img src="instagram.svg" alt="Instagram" /></a>
+<a href="https://instagram.com/hizz.el"><img src="instagram.svg" alt="Instagram" /></a>
 <a href="mailto:hizkiaimanuel865@gmail.com"><img src="email.svg" alt="Email" /></a>
 <a href="https://tiktok.com/@wizzzk1ng"><img src="tiktok.svg" alt="TikTok" /></a>
+
 </div>
