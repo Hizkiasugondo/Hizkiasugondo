@@ -43,8 +43,7 @@ dan membangun project sendiri.
 
 <img src="https://github-readme-stats.vercel.app/api?username=Hizkiasugondo&show_icons=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&hide_border=true" />
 
-## ─── Find Me ───
-
+<img src="findme.svg" alt="Find Me" width="100%" />
 <a href="https://github.com/Hizkiasugondo"><img src="github.svg" alt="GitHub" /></a>
 <a href="https://instagram.com//hizz.el"><img src="instagram.svg" alt="Instagram" /></a>
 <a href="mailto:hizkiaimanuel865@gmail.com"><img src="email.svg" alt="Email" /></a>
