@@ -8,15 +8,15 @@
 
 <img src="./mata.svg" alt="Mata mengintip" align="right" width="190">
 
-<p>Hi, I'm <b>Hizkia</b> 👋 a Full Stack Developer and Informatics student who likes turning random ideas into things people can actually use.</p>
+<p>Hi, I'm <b>Hizkia</b>, a Full Stack Developer and Informatics student who likes turning random ideas into things people can actually use.</p>
 
 <p>I build web apps from end to end: sketching the interface in Figma, designing the database, writing the backend, and getting it all deployed.</p>
 
 <p>My usual loop: idea → design → code → break it → fix it → act surprised when it works.</p>
 
-<p>Currently exploring <b>Go</b> and <b>Docker</b>. When I'm not coding, I'm usually playing guitar 🎸</p>
+<p>Currently exploring <b>Go</b> and <b>Docker</b>. When I'm not coding, I'm usually enjoying music.</p>
 
-<p>🎯 I'm <b>open to internship opportunities</b> where I can work on real products, learn from an experienced team, and ship things that matter. Got a project or an opening? Just say hi.</p>
+<p>I'm <b>open to internship opportunities</b> where I can work on real products, learn from an experienced team, and ship things that matter. Got a project or an opening? Just say hi.</p>
 
 <br clear="right">
 
