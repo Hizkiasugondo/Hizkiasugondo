@@ -45,7 +45,8 @@ dan membangun project sendiri.
 
 ## ─── Find Me ───
 
-[![Email](https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:hizkiaimanuel865@gmail.com)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FFFFFF?style=for-the-badge&logo=instagram&logoColor=black)](https://instagram.com/usernamekamu)
+<a href="https://github.com/Hizkiasugondo"><img src="github.svg" alt="GitHub" /></a>
+<a href="https://instagram.com/usernamekamu"><img src="instagram.svg" alt="Instagram" /></a>
+<a href="mailto:hizkiaimanuel865@gmail.com"><img src="email.svg" alt="Email" /></a>
 
 </div>
