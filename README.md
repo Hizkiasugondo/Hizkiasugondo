@@ -1,8 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&text=Hizkia%20Sugondo&fontColor=FFFFFF&fontSize=50" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&color=FFFFFF&center=true&vCenter=true&width=500&lines=Web+Developer;Lagi+belajar+setiap+hari" />
+<img src="banner.svg" alt="From Concept to Reality" width="100%" />
 
 ## ─── Who Am I ───
 
